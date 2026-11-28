@@ -1,6 +1,8 @@
 const { test, expect } = require("@playwright/test");
 
-// Bài 2 - cả nhóm; hỗ trợ: Bùi Thị Tường Vy - Thành viên D
+
+// Bài 2 - Bùi Thị Tường Vy - Thành viên D
+
 // TC-TR-01
 test("TC-TR-01: Transfer 2,000,000 VND successfully", async ({ page }) => {
 
